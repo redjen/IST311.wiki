@@ -1,7 +1,7 @@
 # Workflow
 
 
-# Writing code and making changes
+## Writing code and making changes
 
 Always work on a branch that is not "master". This is not only a requirement for working with our remote repository, but provides you with several advantages. You can work on multiple versions of the project at once if you like, keeping unrelated parts of your work separate from each other and with their own history for reverting. You can "throw out" or revert work more easily. It's also easier to keep your local files in sync with the remote repository.
 
@@ -9,6 +9,8 @@ You should sync (pull and rebase) from the remote repository frequently. This he
 
 
 ## Steps for the git CLI
+
+### Setup and making your changes
 
 1. Create a local branch for your work using the master branch as the source.  
     `git checkout master`  
@@ -27,7 +29,7 @@ You should sync (pull and rebase) from the remote repository frequently. This he
 1. Commit all of your changes. Use a brief but descriptive one-line sentence to summarize the change, create a blank line, and then add additional comments if needed to understand the change.
     `git commit -a`
 
-# Creating the pull request and merging changes
+### Creating the pull request and merging changes
 
 1. Push your branch to remote.  
     `git push -u origin YOURBRANCHNAME`  
@@ -38,7 +40,7 @@ You should sync (pull and rebase) from the remote repository frequently. This he
 1. … but also send a message on Hangouts and ask someone to review your code.
 1. Once the change is approved, go to your pull request and click the "squash and merge" button.
 
-# Clean up your local repository
+### Clean up your local repository
 1. Pull your change and other recent changes.
     `git checkout master`
     `git pull`
