@@ -6,6 +6,8 @@ The first step is to initialize the DAO. The factory pattern is used here to red
 
     AccountDao dao = AccountDaoFactory.getDao();
 
+The dao will return null if an account is not found. This should always be checked performing any operations involving the account.
+
 
 # Authenticating accounts
 
