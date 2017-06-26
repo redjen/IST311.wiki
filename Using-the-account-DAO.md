@@ -1,6 +1,6 @@
 # Background and initialization
 
-The AccountDao interface defines the behavior of a class that gets account data. Use it for all operations that require reading and writing accounts in storage.
+The AccountDao interface defines the behavior of a class that gets account data. Use it for all operations that require reading and writing accounts in storage. AccountDao implementations throw AccountDaoException if problems reading or writing the account data are encountered. This may or may not be fatal depending on circumstance. It's best to handle this exception when using the AccountDao instead of throwing it, if possible.
 
 The first step is to initialize the DAO. The factory pattern is used here to reduce the amount of refactoring needed if the AccountDao implementation changes from one storage type to another.
 
