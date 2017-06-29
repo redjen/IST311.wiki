@@ -20,6 +20,8 @@ There is a second static method that can be used to pass a byte[] seed for gener
 
     String seed = CryptoRandomSeed.create(new[] {1,2,3,4,5});
 
+**UidSeed**
+
 UidSeed is the second object that can be used to generate a seed. It uses the built in UID class.
 It can be instantiated or called by static methods. 
 
