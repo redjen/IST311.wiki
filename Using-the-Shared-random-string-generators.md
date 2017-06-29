@@ -38,7 +38,7 @@ To generate a random uuid with a minimum and maximum bit value:
     UidSeed seed = new UidSeed(min,max);
     String result = seed.generate(0);
 
-The object will used minimum and maximum when they are not set to -1.
+The object will use minimum and maximum when they are not set to -1.
 
 To generate a seed statically
 
