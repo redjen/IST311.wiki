@@ -1,5 +1,7 @@
 # Workflow
 
+## Initial setup
+
 
 ## Writing code and making changes
 
@@ -9,6 +11,12 @@ You should sync (pull and rebase) from the remote repository frequently. This he
 
 
 ## Steps for the git CLI
+
+### Clone the repository
+
+Make sure that you've accepted the invitation to be a collaborator on the project by using the [invite page](https://github.com/redjen/FoodMood/invitations). 
+
+Download [Git Bash](https://help.github.com/articles/set-up-git/) or [GitHub Desktop](https://desktop.github.com/) then follow these instructions: https://help.github.com/articles/cloning-a-repository/
 
 ### Setup and making your changes
 
@@ -33,7 +41,7 @@ You should sync (pull and rebase) from the remote repository frequently. This he
 
 1. Push your branch to remote.  
     `git push -u origin YOURBRANCHNAME`  
-1. Go to https://github.com/redjen/IST311/pulls and click New Request. (You can also click the "new pull request" button on https://github.com/redjen/IST311 if yours was the most recent push).
+1. Go to https://github.com/redjen/FoodMood/pulls and click New Request. (You can also click the "new pull request" button on https://github.com/redjen/FoodMoodif yours was the most recent push).
 1. Set the base to master and compare to your branch.
 1. Add a succinct description of your changes. The summary should be one sentence.
 1. Add the other group members to the "Reviewer" field on the right to send a notification.
